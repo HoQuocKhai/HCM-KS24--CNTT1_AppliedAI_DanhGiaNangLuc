@@ -1,4 +1,4 @@
-"""Verify the packaged application with a local fake LLM; no real key or Internet."""
+"""Kiểm tra bản JAR với LLM giả cục bộ, không cần khóa thật hoặc Internet."""
 
 import argparse
 import json
@@ -74,7 +74,7 @@ def main():
                     time.sleep(delay)
                 self.wfile.write(data)
             except (BrokenPipeError, ConnectionResetError, ConnectionAbortedError):
-                pass  # Expected when testing client cancellation.
+                pass  # Bên gọi ngắt kết nối khi kiểm tra quá thời gian chờ.
 
     fake = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
     fake.daemon_threads = True

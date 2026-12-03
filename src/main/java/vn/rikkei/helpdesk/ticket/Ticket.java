@@ -23,10 +23,10 @@ public class Ticket {
     private String body;
     private String category;
 
-    /** LOW, MEDIUM, HIGH, URGENT */
+    /** Mức ưu tiên: LOW, MEDIUM, HIGH, URGENT. */
     private String priority;
 
-    /** OPEN, IN_PROGRESS, RESOLVED, CLOSED */
+    /** Trạng thái: OPEN, IN_PROGRESS, RESOLVED, CLOSED. */
     private String status;
 
     private String assignee;

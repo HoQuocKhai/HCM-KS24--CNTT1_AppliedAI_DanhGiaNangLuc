@@ -1,5 +1,5 @@
 -- Dữ liệu mẫu. Khi chấm, bộ chấm dùng bộ dữ liệu khác cùng cấu trúc.
--- Ngày giờ tính tương đối so với lúc ứng dụng khởi động (DATEADD ... CURRENT_DATE).
+-- Ngày giờ tính theo thời điểm khởi động bằng DATEADD và LOCALTIMESTAMP.
 INSERT INTO articles (title, category, content) VALUES
   ('Đổi mật khẩu tài khoản', 'ACCOUNT', 'Vào Cài đặt > Bảo mật > Đổi mật khẩu. Mật khẩu tối thiểu 8 ký tự.'),
   ('Khôi phục tài khoản bị khoá', 'ACCOUNT', 'Sau 5 lần sai mật khẩu, tài khoản bị khoá 30 phút. Dùng ''Quên mật khẩu'' để mở khoá ngay.'),

@@ -1,4 +1,4 @@
--- Lược đồ HelpDesk (H2 chế độ MySQL). Chạy lại mỗi lần ứng dụng khởi động.
+-- Lược đồ HelpDesk dùng H2 ở chế độ tương thích MySQL, tạo lại khi ứng dụng khởi động.
 DROP TABLE IF EXISTS tickets;
 DROP TABLE IF EXISTS articles;
 

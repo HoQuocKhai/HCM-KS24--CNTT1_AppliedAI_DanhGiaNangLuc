@@ -2,7 +2,7 @@ package vn.rikkei.helpdesk.common;
 
 import org.springframework.http.HttpStatus;
 
-/** Lỗi nghiệp vụ có mã HTTP và mã lỗi riêng, ví dụ 409 CONFLICT. */
+/** Lỗi nghiệp vụ với mã HTTP và mã lỗi riêng. */
 public class BusinessException extends RuntimeException {
 
     private final HttpStatus status;

@@ -90,7 +90,7 @@ public class AiOutputParser {
         if (trimmed.startsWith("```") && trimmed.indexOf('\n') >= 0) {
             trimmed = trimmed.substring(trimmed.indexOf('\n') + 1).strip();
         }
-        // Một mảng JSON không phải đối tượng triage, kể cả khi nó chứa object.
+        // Kết quả phân loại phải là một đối tượng JSON, không phải mảng.
         if (trimmed.startsWith("[")) {
             throw new InvalidAiOutputException();
         }
@@ -119,14 +119,14 @@ public class AiOutputParser {
                             return node;
                         }
                     } catch (InvalidAiOutputException ex) {
-                        // Dấu ngoặc trong lời dẫn không được che mất JSON hợp lệ phía sau.
+                        // Bỏ qua phần trong ngoặc không phải JSON để đọc kết quả phía sau.
                     }
                     start = i;
                     break;
                 }
             }
             if (depth > 0) {
-                // Không quét lại từng ngoặc lồng nhau: JSON hỏng dài vẫn xử lý tuyến tính.
+                // Dừng khi thiếu ngoặc đóng, tránh quét lặp lại chuỗi hỏng.
                 throw new InvalidAiOutputException();
             }
         }

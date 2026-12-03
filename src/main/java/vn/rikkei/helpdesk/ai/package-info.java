@@ -1,6 +1,5 @@
 /**
- * Mục 4.3 – tính năng AI. Viết mã gọi LLM trong gói này (được tạo thêm lớp, gói con).
- * Cấu hình đọc từ application.properties: llm.base-url, llm.api-key, llm.model, llm.timeout-seconds
- * (lấy từ biến môi trường LLM_BASE_URL, LLM_API_KEY, LLM_MODEL, LLM_TIMEOUT_SECONDS).
+ * Phân loại yêu cầu hỗ trợ bằng LLM qua API Chat Completions.
+ * Đọc địa chỉ dịch vụ, khóa API, model và thời gian chờ từ các thuộc tính llm.*.
  */
 package vn.rikkei.helpdesk.ai;

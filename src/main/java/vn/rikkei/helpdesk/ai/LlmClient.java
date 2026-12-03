@@ -70,7 +70,7 @@ public class LlmClient {
                     .POST(HttpRequest.BodyPublishers.ofString(json, StandardCharsets.UTF_8))
                     .build();
             pending = httpClient.sendAsync(request, HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8));
-            // Giới hạn cả thời gian nhận body, kể cả khi upstream gửi header rồi treo.
+            // Giới hạn cả thời gian nhận nội dung sau khi dịch vụ đã gửi tiêu đề.
             HttpResponse<String> response = pending.get(timeoutSeconds, TimeUnit.SECONDS);
             return new Reply(response.statusCode(), response.body(),
                     response.headers().firstValue("Retry-After").orElse(null));

@@ -3,7 +3,7 @@ param(
     [string]$BaseUrl = 'http://localhost:8080'
 )
 
-# Run against a local development instance. Each run creates one CLOSED demo ticket.
+# Chỉ chạy trên môi trường phát triển. Mỗi lần chạy tạo một phiếu thử rồi chuyển sang CLOSED.
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Net.Http

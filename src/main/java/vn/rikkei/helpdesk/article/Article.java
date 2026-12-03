@@ -6,7 +6,7 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
-/** Bài viết hướng dẫn trong kho tri thức (knowledge base). */
+/** Bài viết hướng dẫn trong kho tri thức. */
 @Entity
 @Table(name = "articles")
 public class Article {
@@ -17,7 +17,7 @@ public class Article {
 
     private String title;
 
-    /** ACCOUNT, BILLING, TECHNICAL, SHIPPING */
+    /** Nhóm bài viết: ACCOUNT, BILLING, TECHNICAL, SHIPPING. */
     private String category;
 
     private String content;

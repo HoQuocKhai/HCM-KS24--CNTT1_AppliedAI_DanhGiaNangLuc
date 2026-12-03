@@ -95,7 +95,7 @@ final class FakeLlmServer implements AutoCloseable {
         } catch (InterruptedException ex) {
             Thread.currentThread().interrupt();
         } catch (IOException ex) {
-            // Client có thể ngắt kết nối trong test timeout.
+            // Bên gọi ngắt kết nối khi kiểm tra quá thời gian chờ.
         } finally {
             exchange.close();
         }

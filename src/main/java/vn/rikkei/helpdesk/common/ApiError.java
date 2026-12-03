@@ -4,8 +4,8 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 /**
- * Định dạng lỗi chung của toàn bộ API: status, error (mã lỗi), message, path, timestamp, details.
- * details chỉ có phần tử khi lỗi kiểm tra dữ liệu (mỗi phần tử: field + message).
+ * Cấu trúc lỗi API gồm status, error, message, path, timestamp và details.
+ * details liệt kê field và message khi dữ liệu đầu vào không hợp lệ.
  */
 public record ApiError(int status, String error, String message, String path,
                        LocalDateTime timestamp, List<FieldViolation> details) {
