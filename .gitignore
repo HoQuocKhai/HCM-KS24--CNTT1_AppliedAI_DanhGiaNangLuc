@@ -12,3 +12,8 @@ build/
 .env
 .env.*
 !.env.example
+
+# Local contributor and verification notes
+/AGENTS.md
+/KIEM_CHUNG_FRESHER.md
+/KIEM_CHUNG_JUNIOR.md

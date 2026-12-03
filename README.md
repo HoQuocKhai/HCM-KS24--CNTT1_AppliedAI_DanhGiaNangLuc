@@ -44,8 +44,8 @@ Spring Boot không tự đọc `.env`. Không đưa khóa thật vào mã, tài 
 
 ## Tự kiểm chứng
 
-- [Hướng dẫn Intern/Fresher](KIEM_CHUNG_FRESHER.md): giải thích thay đổi, lệnh test và gọi API thủ công.
-- [Hướng dẫn Junior](KIEM_CHUNG_JUNIOR.md): LLM giả, cache, retry, timeout, injection và bảng tiêu chí.
+- [Kiểm thử Intern/Fresher](src/test/java/vn/rikkei/helpdesk/ticket/TicketApiTest.java): quy tắc ticket, mã lỗi và các trường hợp biên.
+- [Kiểm thử Junior](src/test/java/vn/rikkei/helpdesk/ai/AiApiTest.java): LLM giả, cache, retry, timeout và injection.
 - [Nhật ký bài làm](bai_lam.md): sửa lỗi, prompt và bằng chứng kiểm chứng.
 
 Chạy kiểm chứng Fresher trong terminal thứ hai khi ứng dụng đang chạy:
